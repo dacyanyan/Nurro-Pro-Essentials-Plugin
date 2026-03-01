@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script src="main.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background-color: #333333;">
+  <sp-heading style="padding: 0px; margin: 0px;">
+    <sp-div class="flex p-10 text-14 items-center" style="background-color: #2E2E2E;">
+      <img src="logo/logo.png" style="width: 18px; height: 18px; margin-right: 8px;"></img><sp-span class="font-bold"
+        style="margin-right: 2px;">Nurro Pro Essentials
+      </sp-span><sp-span class="font-light">-
+        Plugins</sp-span>
+    </sp-div>
+    <sp-ol class="flex p-10 items-center text-13 justify-around" id="tab-menu" style="display: none;">
+      <sp-li class="tab active" id="btn-tab-1"><sp-span>AI Generator</sp-span></sp-li>
+      <sp-li class="tab" id="btn-tab-2"><sp-span>Stock Image</sp-span></sp-li>
+      <!-- <sp-li class="tab" id="btn-tab-3"><sp-span>Retouching</sp-span></sp-li> -->
+    </sp-ol>
+  </sp-heading>
+  <sp-body>
+    <!-- Main screen -->
+    <sp-div class="tab-content" id="tab-0">
+      <sp-div class="p-10">
+        <img src="image/cover.png" style="width: 100%; border-radius: 7px;"></img>
+      </sp-div>
+      <sp-div class="px-10 pt-10 text-center">
+        <sp-span class="text-17">
+          All in One Seamless Plugins
+        </sp-span>
+      </sp-div>
+      <sp-div class="px-10 text-center flex" style="justify-content: center;">
+        <sp-span class="font-bold" style="width: 90%; color: #9F9F9F; font-weight: 200; font-size: 13px;">
+          Powerful Creative Tools — AI Visuals, Stock Images and Pro Retouching Preset in Seamless Panel.
+        </sp-span>
+      </sp-div>
+      <hr style="border: 1px solid #4E4E4E; margin-left: 11px; margin-right: 11px; margin-top: 20px;" />
+      <sp-div class="px-10 pt-5 flex justify-between items-center">
+        <sp-span class="font-bold text-13">
+          Enter License Code :
+        </sp-span>
+        <sp-div class="flex items-center text-13" id="btn-licenses-get">
+          <sp-span class="hover-text-green">Get
+            license Here</sp-span>
+        </sp-div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <input id="input-licenses" type="password" placeholder="Paste here..."></input>
+        <div class="btn-simple btn-light" style="width: 20% !important; margin-left: 5px;" id="btn-connect-licenses">
+          Connect</div>
+      </sp-div>
+    </sp-div>
+    <!-- Tab 1 -->
+    <sp-div class="tab-content" id="tab-1" style="display: none;">
+      <sp-div class="p-10" id="image-nanobanana">
+        <img src="image/cover-small.png" class="img-nanobanan"></img>
+      </sp-div>
+      <sp-div class="px-10" style="display: flex;">
+        <textarea
+          style="flex-grow: 1; height: 60px; border: 0.5px solid #4E4E4E; padding: 10px; background-color: #2B2B2B !important; border-radius: 5px; margin: 0px;"
+          id="input-nanobanana" placeholder="Describe the image generate..."></textarea>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex mt-5">
+        <div class="btn btn-dark" style="margin-right: 5px;" id="btn-nanobana-generate">Generate</div>
+        <div class="btn btn-dark" style="margin-left: 5px;" id="btn-nanobanana-apply">Apply</div>
+      </sp-div>
+      <hr style="border: 1px solid #4E4E4E; margin-left: 11px; margin-right: 11px; margin-top: 10px;" />
+      <sp-div class="px-10 pt-5 flex mt-1">
+        <sp-span class="font-bold text-14">
+          Nano Banana Keys :
+        </sp-span>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <input type="password" placeholder="Paste here..." id="input-nanobanana-api-key"></input>
+        <div class="btn-simple btn-light" id="btn-nanobanana-connect" style="width: 20% !important; margin-left: 5px;">
+          Connect</div>
+      </sp-div>
+      <sp-div style="height: 4px;"></sp-div>
+    </sp-div>
+    <!-- Tab 2 -->
+    <sp-div class="tab-content" id="tab-2" style="display: none;">
+      <sp-div class="px-10 pt-5">
+        <div class="flex items-center bg-search">
+          <input id="input-unsplash-search" type="text" placeholder="Search Image..."></input>
+          <img id="btn-unsplash-search" src="icons/search.png"
+            style="height: 20px; margin-left: 15px; margin-right: 15px;"></img>
+        </div>
+      </sp-div>
+      <sp-div class="px-10 pt-5">
+        <sp-div id="box-unsplash" class="flex justify-between"
+          style="flex-wrap: wrap; row-gap: 2x; height: 222px; overflow: auto;">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+          <img src="image/blank-unsplash.png" class="img-stock">
+        </sp-div>
+      </sp-div>
+      <sp-div class="px-10">
+        <div class="btn btn-white" id="btn-unsplash-insert-canvas">Insert To Canvas</div>
+      </sp-div>
+      <hr style="border: 1px solid #4E4E4E; margin-left: 11px; margin-right: 11px; margin-top: 10px;" />
+      <sp-div class="px-10 pt-5 flex justify-between items-center">
+        <sp-span class="font-bold text-14">
+          Unsplash API Keys :
+        </sp-span>
+        <sp-div class="flex items-center text-14">
+          <sp-span class="font-bold">
+            Limit per Hour:
+          </sp-span>
+          <sp-span style="color: #60CC2E; font-weight: bold;" id="limit-unsplash-search">#</sp-span>
+        </sp-div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <input id="input-unsplash-api-key" type="password" placeholder="Paste here..."></input>
+        <div id="btn-unsplash-connect" class="btn-simple btn-light" style="width: 20% !important; margin-left: 5px;">
+          Connect</div>
+      </sp-div>
+      <sp-div style="height: 5px;"></sp-div>
+    </sp-div>
+    <!-- Tab 3 -->
+    <sp-div class="tab-content" id="tab-3" style="display: none;">
+      <sp-div class="px-10 flex">
+        <sp-span class="font-bold text-14">
+          Beauty & Potraits
+        </sp-span>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex" style="margin-top: 8px;">
+        <div class="btn btn-dark" style="margin-right: 5px;" id="btn-high-end-retouch">High-End Retouch</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">Auto Brightness</div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <div class="btn btn-dark" style="margin-right: 5px;">Teeth Whitening</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">Blemish Removal</div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <div class="btn btn-dark" style="margin-right: 5px;">Add Blush</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">Dodge & Burn</div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex" style="margin-top: 10px;">
+        <sp-span class="font-bold text-14">
+          Enhancement
+        </sp-span>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex" style="margin-top: 8px;">
+        <div class="btn btn-dark" style="margin-right: 5px;">Sharpen Detail</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">Noise Reduction</div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <div class="btn btn-dark" style="margin-right: 5px;">Enhance Image</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">Color Pop</div>
+      </sp-div>
+      <sp-div class="px-10 pt-5 flex">
+        <div class="btn btn-dark" style="margin-right: 5px;" id="btn-faded-film-grain">Faded Film Grain</div>
+        <div class="btn btn-dark" style="margin-left: 5px;">HDR Boost</div>
+      </sp-div>
+      <sp-div class="px-10 text-center" style="margin-top: 45px; margin-bottom: 21px;">
+        <sp-span class="text-13" style="color: #9F9F9F">
+          Will be added in the next update...
+        </sp-span>
+      </sp-div>
+    </sp-div>
+  </sp-body>
+  <footer class="flex justify-between px-10"
+    style="padding-bottom: 15px; padding-top: 0px; text-align: start; align-items: end; margin: 0px;">
+    <sp-div>
+      <sp-div class="flex" style="flex-wrap: column;">
+        <sp-span class="font-bold text-12" style="color: #9F9F9F; font-weight: 200; font-size: 10px; font-size: 12px;">
+          Plugins Dev
+        </sp-span>
+      </sp-div>
+      <sp-div>
+        <sp-span class="font-bold text-12" style="color: white; font-weight: 500; font-size: 10px; font-size: 12px;">
+          @bynurro teams
+        </sp-span>
+      </sp-div>
+    </sp-div>
+    <sp-div>
+      <sp-span class="font-bold text-12" style="color: white; font-weight: 500; font-size: 10px; font-size: 12px;">
+        Version 01
+      </sp-span>
+    </sp-div>
+  </footer>
+</body>
+
+</html>
